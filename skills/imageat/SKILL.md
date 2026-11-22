@@ -123,6 +123,31 @@ Models (live list: `GET https://imageat.com/api/v1/models/videos`):
 - `midjourney-v8` is image-to-video only: `imageUrl` is required, `resolution` is 480p or 720p,
   `motion` is low or high. Each run returns 4 five-second clips in `urls`.
 
+## Run a ready-made template (asynchronous)
+
+Versioned templates turn photos into a fixed result; the prompt and model are owned by imageat.
+`GET https://imageat.com/api/v1/templates` lists them (input names, output, USD price). Current ids:
+
+- `paper-cutout-cartoon-v1`: `photo` → 1K · 3:4 PNG, $0.16 per output
+- `hotel-lobby-swap-v1`: `left_photo`, `right_photo` → 15s · 480p · 16:9 MP4 with audio, $2.99 per output
+- `liquid-car-reveal-v1`: `car_photo` → 10s · 480p · 9:16 MP4 with audio, $2.06 per output
+- `gta-6-character-v1`: `photo` → 1K · 3:4 PNG, $0.16 per output
+- `gta-6-convertible-drive-v1`: `photo` → 15s · 480p · 9:16 MP4 with audio, $9.55 per output
+- `gta-6-gamer-apocalypse-v1`: `photo` → 19s · 480p · 4:3 MP4 with audio, $12.72 per output
+- …and 128 more trend templates: `GET /v1/templates` lists every id with its inputs and price.
+
+```bash
+curl -X POST "https://imageat.com/api/v1/templates/hotel-lobby-swap-v1/run" \
+  -H "Authorization: Bearer $IMAGEAT_API_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: UNIQUE_ID" \
+  -d '{"inputs":{"left_photo":"https://example.com/a.jpg","right_photo":"https://example.com/b.jpg"}}'
+```
+
+The 202 response has `id`. Poll `GET https://imageat.com/api/v1/templates/jobs/JOB_ID` every 3-10 seconds until `status` is
+`completed` (read `output.url`) or `failed` (read `error.message`; the charge is refunded). Template runs
+are billed to the USD API balance only, never website credits. Reuse the same Idempotency-Key when retrying.
+
 ## Post to social accounts (Social Hub)
 
 The user connects Instagram, Facebook Pages, LinkedIn, X and others at
