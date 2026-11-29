@@ -32,11 +32,12 @@ The response contains `url` (one image) or `urls` (several), hosted on cdn.image
 
 Models (live list: `GET https://imageat.com/api/v1/models/images`):
 
+- `gpt-image-2.6` (GPT Image 2.6): OpenAI's newest image model: five quality tiers, edits with references, transparent cut-outs, and animated GIFs (outputFormat "gif"). Add gpt-image-2.6-sunburst for the slower, finer-detail variant. From $0.02 / image.
 - `nano-banana-pro` (Nano Banana Pro): High-fidelity generation and editing with up to 4K output. From $0.40 / image.
 - `nano-banana-2.1` (Nano Banana 2.1): Google's newest Nano Banana: up to 4K, extreme 8:1 to 1:8 ratios, up to 14 references, and optional web search grounding. From $0.16 / image.
 - `krea-3` (Krea 3): Krea's newest model: aesthetic generation with prompt expansion, faithful instruction edits, up to 4 references, 1K or 2K. From $0.06 / image.
 - `nano-banana-2` (Nano Banana 2): Fast, cost-efficient generation for iterative creative work. From $0.16 / image.
-- `gpt-image-2.5` (GPT Image 2.5): OpenAI's newest image model: five quality tiers, scoped edits, and transparent cut-outs. Add gpt-image-2.5-sunburst for the slower, finer-detail variant. From $0.02 / image.
+- `gpt-image-2.5` (GPT Image 2.5): OpenAI image model: five quality tiers, scoped edits, and transparent cut-outs. Add gpt-image-2.5-sunburst for the slower, finer-detail variant. From $0.02 / image.
 - `midjourney-v8` (Midjourney V8): Midjourney V8.2 with stylize, chaos, weird, and style references. Every run returns 4 images; native 2K HD optional. From $0.18 / 4 images.
 - `gpt-image-2` (GPT Image 2): Precise instruction following with selectable quality tiers. From $0.02 / image.
 - `kling-image-4` (Kling Image 4.0): Kling's newest image model: 2K or 4K stills and edits with up to 10 reference images for identity and style. From $0.13 / image.
