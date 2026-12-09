@@ -34,6 +34,7 @@ Models (live list: `GET https://imageat.com/api/v1/models/images`):
 
 - `gpt-image-2.6` (GPT Image 2.6): OpenAI's newest image model: five quality tiers, edits with references, transparent cut-outs, and animated GIFs (outputFormat "gif"). Add gpt-image-2.6-sunburst for the slower, finer-detail variant. From $0.02 / image.
 - `nano-banana-pro` (Nano Banana Pro): High-fidelity generation and editing with up to 4K output. From $0.40 / image.
+- `nano-banana-3` (Nano Banana 3): Google's newest and most precise image model: up to 4K, exact hex colors and named fonts, transparent backgrounds, extreme 8:1 to 1:8 ratios, up to 14 references, and web search grounding. From $0.12 / image.
 - `nano-banana-2.1` (Nano Banana 2.1): Google's newest Nano Banana: up to 4K, extreme 8:1 to 1:8 ratios, up to 14 references, and optional web search grounding. From $0.16 / image.
 - `krea-3` (Krea 3): Krea's newest model: aesthetic generation with prompt expansion, faithful instruction edits, up to 4 references, 1K or 2K. From $0.06 / image.
 - `nano-banana-2` (Nano Banana 2): Fast, cost-efficient generation for iterative creative work. From $0.16 / image.
