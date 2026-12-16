@@ -99,6 +99,7 @@ Models (live list: `GET https://imageat.com/api/v1/models/videos`):
 
 - `happy-wan` (HappyWan Black Falcon): Text, image, first/last-frame or reference video (images as referenceImageUrls[], audio as referenceAudioUrls[]; say how to use them, e.g. "Image 1 waves at the camera"); aspect auto, 21:9, 16:9, 4:3, 1:1, 3:4 or 9:16; 2–45s · 480p/720p/1080p · audio; From $0.10/sec.
 - `gemini-omni-12` (Gemini Omni Flash 1.2): Text, image, first/last-frame (≤10s) or reference-image (up to 10) video, 16:9 or 9:16; 3–15s · 360p/720p/1080p/4K · audio; From $0.055/sec.
+- `kling45` (Kling 4.5): Text, image or first/last-frame video; aspect auto, 21:9, 16:9, 4:3, 1:1, 3:4 or 9:16 (text only). Turn a finished 480p draft into 1080p within 14 days by sending its taskId as draftTaskId (billed at the 1080p rate); 3–45s · 480p draft/1080p · audio; From $0.10/sec.
 - `kling4` (Kling 4.0): Text, image, first/last-frame, reference-image (up to 10) or video edit (mode edit-video, billed per source second); 3–30s · 720p/1080p; From $0.32/sec.
 - `flux3-max` (FLUX 3 Max): Text, image, or first/last-frame video (firstFrameUrl + lastFrameUrl); 5–20s · 720p/1080p · audio; From $1.71.
 - `magi2` (MAGI-2): Text, image, first/last-frame, or reference video (up to 10 images, 5 videos, 5 audio clips); 4–30s · 1080p · audio; $0.16/sec.
