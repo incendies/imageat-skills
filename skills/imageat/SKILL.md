@@ -97,6 +97,7 @@ Stop when `status` is `completed` (read `url`) or `failed`. Cancel with `POST ht
 
 Models (live list: `GET https://imageat.com/api/v1/models/videos`):
 
+- `seedance26` (Seedance 2.6): Text, image, first/last-frame or reference video (up to 30 referenceImageUrls[], 10 referenceVideoUrls[] and 10 referenceAudioUrls[]; name them @Image1, @Video1, @Audio1 in the prompt); reference video seconds are billed too; aspect auto, 21:9, 16:9, 4:3, 1:1, 3:4 or 9:16; 4–30s · 720p/1080p/4K · audio; From $0.99/sec.
 - `muse-video-2` (Muse Video 2): Text, image or reference video (up to 20 referenceImageUrls[] and 5 referenceAudioUrls[]; name them @Image1, @Audio1 in the prompt); no last frame; aspect auto, 21:9, 16:9, 4:3, 1:1, 3:4 or 9:16; audio is always on; 4–30s · 720p · audio; From $0.16/sec.
 - `happy-wan` (HappyWan Black Falcon): Text, image, first/last-frame or reference video (images as referenceImageUrls[], audio as referenceAudioUrls[]; say how to use them, e.g. "Image 1 waves at the camera"); aspect auto, 21:9, 16:9, 4:3, 1:1, 3:4 or 9:16; 2–45s · 480p/720p/1080p · audio; From $0.10/sec.
 - `gemini-omni-12` (Gemini Omni Flash 1.2): Text, image, first/last-frame (≤10s) or reference-image (up to 10) video, 16:9 or 9:16; 3–15s · 360p/720p/1080p/4K · audio; From $0.055/sec.
